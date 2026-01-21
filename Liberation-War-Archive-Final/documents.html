@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiberationWarArchive-Documents</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand lwa-brand text-success" href="index.html">Liberation War</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="documents.html">Documents</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="interviews.html">Interviews</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="photographs.html">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link btn btn-success text-dark px-3 ms-lg-2" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <section class="inerbnr py-4 bg-dark text-light">
+        <div class="continer">
+            <div class="text-center mb-5">
+                <h1 class="text-success">Documents Archive</h1>
+                <p class="lead">Explore historical records from the <span class="text-warning">1971</span> Liberation <span class="text-danger">War</span>.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <div class="text-center mb-4">
+            <button class="btn btn-outline-primary mx-1 filter-btn active" data-filter="all">All</button>
+            <button class="btn btn-outline-primary mx-1 filter-btn" data-filter="declaration">Declarations</button>
+            <button class="btn btn-outline-primary mx-1 filter-btn" data-filter="treaty">Treaties</button>
+            <button class="btn btn-outline-primary mx-1 filter-btn" data-filter="letter">Letters</button>
+        </div>
+
+        <div class="row g-4" id="documentGrid">
+            <!-- Declarations -->
+            <div class="col-md-4 document-item" data-category="declaration" data-date="1971" data-relevance="high">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-primary">Declaration</span>
+                        <h5 class="mt-2">Declaration of Independence</h5>
+                        <p>Proclamation of Bangladesh independence.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal1">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="declaration" data-date="1971" data-relevance="high">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-primary">Declaration</span>
+                        <h5 class="mt-2">Provisional Govt Declaration</h5>
+                        <p>Formation of provisional government.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal2">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="declaration" data-date="1971" data-relevance="medium">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-primary">Declaration</span>
+                        <h5 class="mt-2">Mujib Nagar Declaration</h5>
+                        <p>Administrative declaration during war.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal3">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="declaration" data-date="1971" data-relevance="medium">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-primary">Declaration</span>
+                        <h5 class="mt-2">Freedom Broadcast</h5>
+                        <p>Radio broadcast declaration.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal4">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Treaties -->
+            <div class="col-md-4 document-item" data-category="treaty" data-date="1972" data-relevance="medium">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-success">Treaty</span>
+                        <h5 class="mt-2">Indo–Bangladesh Treaty of Friendship</h5>
+                        <p>Post-war diplomatic treaty.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal5">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="treaty" data-date="1972" data-relevance="high">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-success">Treaty</span>
+                        <h5 class="mt-2">Simla Agreement</h5>
+                        <p>Regional peace agreement.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal6">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="treaty" data-date="1972" data-relevance="medium">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-success">Treaty</span>
+                        <h5 class="mt-2">Trade Agreement</h5>
+                        <p>Trade relations agreement.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal7">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="treaty" data-date="1972" data-relevance="medium">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-success">Treaty</span>
+                        <h5 class="mt-2">Border Agreement</h5>
+                        <p>Border and security agreement.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal8">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Letters -->
+            <div class="col-md-4 document-item" data-category="letter" data-date="1971" data-relevance="high">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-secondary">Letter</span>
+                        <h5 class="mt-2">Mujib’s Wartime Letters</h5>
+                        <p>Letters during the war.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal9">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="letter" data-date="1971" data-relevance="medium">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-secondary">Letter</span>
+                        <h5 class="mt-2">Freedom Fighter Letters</h5>
+                        <p>Letters from freedom fighters.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal10">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="letter" data-date="1971" data-relevance="medium">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-secondary">Letter</span>
+                        <h5 class="mt-2">Govt Circular Letters</h5>
+                        <p>Official war-time circulars.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal11">View</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 document-item" data-category="letter" data-date="1971" data-relevance="high">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge bg-secondary">Letter</span>
+                        <h5 class="mt-2">International Appeals</h5>
+                        <p>Letters sent to world leaders.</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#modal12">View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Modals -->
+<!-- Repeat this for 12 modals with correct ID and content -->
+<div class="modal fade" id="modal1" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Declaration of Independence</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Official proclamation declaring the independence of Bangladesh.</p>
+        <p><strong>Date:</strong> 26 March 1971</p>
+        <p><strong>Issued By:</strong> Provisional Government of Bangladesh</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal2–12 (similar structure, change ID and content) -->
+<div class="modal fade" id="modal2" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Provisional Govt Declaration</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Formation of provisional government.</p><p><strong>Date:</strong> April 1971</p></div></div></div></div>
+<div class="modal fade" id="modal3" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Mujib Nagar Declaration</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Administrative declaration issued from Mujibnagar.</p><p><strong>Date:</strong> 1971</p></div></div></div></div>
+<div class="modal fade" id="modal4" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Freedom Broadcast</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Radio broadcast declaration to inspire nation.</p><p><strong>Date:</strong> March 1971</p></div></div></div></div>
+<div class="modal fade" id="modal5" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Indo–Bangladesh Treaty of Friendship</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Post-war diplomatic treaty between India and Bangladesh.</p><p><strong>Date:</strong> 1972</p></div></div></div></div>
+<div class="modal fade" id="modal6" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Simla Agreement</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Regional peace agreement.</p><p><strong>Date:</strong> 1972</p></div></div></div></div>
+<div class="modal fade" id="modal7" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Trade Agreement</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Trade relations agreement post independence.</p><p><strong>Date:</strong> 1972</p></div></div></div></div>
+<div class="modal fade" id="modal8" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Border Agreement</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Border and security agreement.</p><p><strong>Date:</strong> 1972</p></div></div></div></div>
+<div class="modal fade" id="modal9" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Mujib’s Wartime Letters</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Letters by Sheikh Mujibur Rahman during the war.</p><p><strong>Date:</strong> 1971</p></div></div></div></div>
+<div class="modal fade" id="modal10" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Freedom Fighter Letters</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Letters by freedom fighters from the battlefield.</p><p><strong>Date:</strong> 1971</p></div></div></div></div>
+<div class="modal fade" id="modal11" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>Government Circular Letters</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Official wartime circulars.</p><p><strong>Date:</strong> 1971</p></div></div></div></div>
+<div class="modal fade" id="modal12" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5>International Appeals</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Appeal letters sent to world leaders.</p><p><strong>Date:</strong> 1971</p></div></div></div></div>
+
+<footer class="bg-dark text-white py-4 mt-5 text-center">
+    <div class="container">
+        <p>&copy; 2025 NITUL | All rights reserved.</p>
+        <p id="liveDateTime"></p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Live Date & Time
+function updateDateTime() {
+    const now = new Date();
+    const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', 
+                      hour: '2-digit', minute: '2-digit', second: '2-digit' };
+    document.getElementById('liveDateTime').textContent = now.toLocaleString('en-US', options);
+}
+setInterval(updateDateTime, 1000);
+updateDateTime();
+
+// Filter
+const filterBtns = document.querySelectorAll('.filter-btn');
+const docs = document.querySelectorAll('.document-item');
+
+filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        docs.forEach(d => {
+            d.style.display = (filter === 'all' || d.dataset.category === filter) ? 'block' : 'none';
+        });
+    });
+});
+</script>
+</body>
+</html>
